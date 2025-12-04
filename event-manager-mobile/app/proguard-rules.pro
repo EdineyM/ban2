@@ -1,0 +1,5 @@
+-keep class com.udesc.eventmanager.data.model.** { *; }
+-keepattributes Signature
+-keepattributes *Annotation*
+-dontwarn okhttp3.**
+-dontwarn retrofit2.**
